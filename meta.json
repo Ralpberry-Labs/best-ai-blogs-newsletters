@@ -1,0 +1,18 @@
+{
+  "description": "The best AI blogs, newsletters and research feeds, curated: daily AI news, weekly roundups, engineering blogs, AI lab blogs, paper feeds, policy and business analysis, podcasts, and reading stacks by role.",
+  "topics": [
+    "ai-newsletters",
+    "ai-blogs",
+    "artificial-intelligence",
+    "machine-learning",
+    "llm",
+    "ai-news",
+    "research-papers",
+    "deep-learning",
+    "awesome-list",
+    "reading-list",
+    "generative-ai",
+    "rss"
+  ],
+  "pages": true
+}

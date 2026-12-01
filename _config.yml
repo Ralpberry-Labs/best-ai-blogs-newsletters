@@ -1,0 +1,6 @@
+title: "Best AI Blogs and Newsletters: The Curated 2027 Reading List"
+description: "The best AI blogs, newsletters and research feeds, curated: daily AI news, weekly roundups, engineering blogs, AI lab blogs, paper feeds, policy and business analysis, podcasts, and reading stacks by role."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
