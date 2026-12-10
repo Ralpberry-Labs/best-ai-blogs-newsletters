@@ -177,6 +177,7 @@ Tip: follow these through RSS (see below) rather than email, and read the techni
 | [Big Technology](https://www.bigtechnology.com/) | Big tech and AI news analysis with a podcast | Free + paid |
 | [Platformer](https://www.platformer.news/) | Tech platforms, policy and AI | Free + paid |
 | [Axios AI+](https://www.axios.com/newsletters/axios-ai-plus) | Short news briefings on AI business and policy | Free |
+| [Launcharium](https://launcharium.com/en/) | AI product rollouts in Poland, with release dates, plan requirements and prices in local currency | Free |
 | [MIT Technology Review: The Algorithm](https://www.technologyreview.com/topic/artificial-intelligence/) | Reported AI journalism | Free + paid |
 
 ## Data and reports
